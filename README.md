@@ -3,7 +3,7 @@
 Basic SOC lab to test endpoint monitoring, log collection, and alert triage on a Windows machine using Wazuh in Docker.
 
 ## Setup
-- **Manager / Dashboard:** Wazuh running in Docker.
+- **SIEM:** Wazuh running in Docker.
 - **Endpoint:** Separate Windows laptop running the Wazuh Agent (`WazuhSvc`), connected over local Wi-Fi.
 
 ![Active Endpoint](screenshots/01-wazuh-active-endpoint.png)
