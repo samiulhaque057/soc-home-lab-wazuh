@@ -29,7 +29,7 @@ Goal: trigger and find repeated Windows logon failures.
 2. Entered the wrong password 3-4 times, then logged in normally.
 3. Filtered **Threat Hunting** in Wazuh for Event ID `4625`.
 
-**Result:** Logged Windows Event ID `4625` (`authentication_failed`) with the host info and mapped to **MITRE ATT&CK T1110 (Brute Force)**.
+**Result:** Logged Windows Event ID 4625 (authentication_failed) with host info during a Brute Force test, but mapped to MITRE ATT&CK T1531 (Account Access Removal) instead of T1110 as the failed attempt was low.
 
 ![Brute Force Alert 1](screenshots/03-wazuh-bruteforce-alert-1.png)
 ![Brute Force Alert 2](screenshots/03-wazuh-bruteforce-alert-2.png)
